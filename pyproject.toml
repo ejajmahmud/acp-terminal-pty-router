@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acp-terminal-pty-router"
+version = "0.1.0"
+description = "Multiplexes Agent Client Protocol terminal/create and terminal/output frames with ANSI stripping, byte caps, and exit tracking"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+acp-terminal-pty-router = "acp_terminal_pty_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["acp_terminal_pty_router*"]
